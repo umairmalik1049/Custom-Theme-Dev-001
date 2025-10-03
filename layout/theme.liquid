@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Shopify Header -->
+  {{ content_for_header }}
+
+    <!-- Stylesheets -->
+    {{ 'application.css' | asset_url | stylesheet_tag }}
+
+    <title>{{ page.title }}</title>
+  </head>
+  <body>
+
+    <!-- Header -->
+  {% section 'header' %}
+
+    <!-- Shopify Body -->
+  {{ content_for_layout }}
+
+    <!-- Footer -->
+    {% section 'footer' %}
+  </body>
+</html>
